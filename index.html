@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="KMS E-Sevai Maiyam - Government services, insurance, mutual funds, trading assistance and exam notifications in Palani.">
+<title>KMS E-Sevai Maiyam | Palani</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #14532d;
+    --blue: #166534;
+    --gold: #84cc16;
+    --light: #f3f8f3;
+    --white: #ffffff;
+    --text: #1f3325;
+    --muted: #647568;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', 'Noto Sans Tamil', sans-serif;
+    background: var(--light);
+    color: var(--text);
+}
+
+.tamil {
+    font-family: 'Noto Sans Tamil', sans-serif;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HEADER */
+
+header {
+    background: var(--navy);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px #0002;
+}
+
+.navbar {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: var(--gold);
+    color: var(--navy);
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.logo h2 {
+    font-size: 21px;
+}
+
+.logo p {
+    color: #d9f99d;
+    font-size: 11px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.nav-call {
+    background: var(--gold);
+    color: var(--navy);
+    padding: 10px 17px;
+    border-radius: 7px;
+    font-weight: 700;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 27px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 570px;
+    background:
+        linear-gradient(120deg, rgba(13,66,35,.97), rgba(22,101,52,.88)),
+        radial-gradient(circle at 80% 30%, #84cc1f55, transparent 40%);
+    display: flex;
+    align-items: center;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::after {
+    content: "KMS";
+    position: absolute;
+    right: -20px;
+    bottom: -90px;
+    font-size: 300px;
+    font-weight: 800;
+    color: #ffffff08;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 750px;
+    padding: 80px 0;
+}
+
+.tag {
+    display: inline-block;
+    background: #84cc1f22;
+    color: #d9f99d;
+    border: 1px solid #84cc1f88;
+    padding: 9px 17px;
+    border-radius: 30px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 62px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero .tamil-title {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #d9f99d;
+}
+
+.hero p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #e2e2f5;
+    max-width: 650px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 32px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    display: inline-block;
+    transition: .3s;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.btn-white {
+    border: 1px solid white;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+/* QUICK INFO */
+
+.quick-info {
+    margin-top: -35px;
+    position: relative;
+    z-index: 2;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: white;
+    box-shadow: 0 10px 35px #00000012;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.info-card {
+    padding: 27px;
+    text-align: center;
+    border-right: 1px solid #eee;
+}
+
+.info-card:last-child {
+    border: none;
+}
+
+.info-card .icon {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.info-card h3 {
+    font-size: 16px;
+    color: var(--navy);
+}
+
+.info-card p {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+/* SECTION */
+
+section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading small {
+    color: #bd851a;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: var(--navy);
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* SERVICES */
+
+.services {
+    background: var(--light);
+}
+
+.search-box {
+    max-width: 550px;
+    margin: 0 auto 35px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 16px 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.search-box input:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px #84cc1f22;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    transition: .3s;
+    box-shadow: 0 4px 15px #00000005;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+    box-shadow: 0 12px 25px #00000010;
+}
+
+.service-icon {
+    width: 48px;
+    height: 48px;
+    background: #ecfdf0;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    font-size: 23px;
+    margin-bottom: 17px;
+}
+
+.service-card h3 {
+    color: var(--navy);
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.service-card p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.7;
+}
+              <div class="service-card" data-search="hdfc ergo health insurance">
+                <div class="service-icon">🏥</div>
+                <h3>HDFC ERGO Health Insurance</h3>
+                <p>Health insurance plan information and enquiry assistance.</p>
+                <a class="service-enquire" href="https://wa.me/919894288851?text=Hello%20KMS%2C%20I%20need%20HDFC%20ERGO%20Insurance%20details." target="_blank" rel="noopener">Enquire on WhatsApp ↗</a>
+            </div>
+
+            <div class="service-card" data-search="galaxy health insurance">
+                <div class="service-icon">🏥</div>
+                <h3>Galaxy Health Insurance</h3>
+                <p>Health insurance plan information and enquiry assistance.</p>
+                <a class="service-enquire" href="https://wa.me/919894288851?text=Hello%20KMS%2C%20I%20need%20Galaxy%20Health%20Insurance%20details." target="_blank" rel="noopener">Enquire on WhatsApp ↗</a>
+            </div>
+
+            <!-- INVESTMENT AND TRADING -->
+            <div class="service-card" data-search="goodwill trading stock market trading">
+                <div class="service-icon">📈</div>
+                <h3>Goodwill Trading</h3>
+                <p>Trading-related service enquiries and assistance. Investments are subject to market risks.</p>
+                <a class="service-enquire" href="https://wa.me/919894288851?text=Hello%20KMS%2C%20I%20need%20Goodwill%20Trading%20details." target="_blank" rel="noopener">Enquire on WhatsApp ↗</a>
+            </div>
+
+            <div class="service-card" data-search="nj wealth mutual funds investment">
+                <div class="service-icon">💹</div>
+                <h3>NJ Wealth – Mutual Funds</h3>
+                <p>Mutual fund information and investment-related enquiry assistance. Mutual fund investments are subject to market risks.</p>
+                <a class="service-enquire" href="https://wa.me/919894288851?text=Hello%20KMS%2C%20I%20need%20NJ%20Wealth%20Mutual%20Fund%20details." target="_blank" rel="noopener">Enquire on WhatsApp ↗</a>
+            </div>
+
+        </div>
+
+        <p class="no-results" id="noResults">No matching services found.</p>
+
+    </div>
+</section>
+
+<!-- GOVERNMENT SCHEMES -->
+
+<section class="special" id="government">
+    <div class="container">
+
+        <div class="section-heading">
+            <small>PUBLIC WELFARE</small>
+            <h2>Government Schemes & Assistance</h2>
+            <p>Application guidance and digital assistance for eligible government services.</p>
+        </div>
+
+        <div class="special-grid">
+
+            <div class="special-card">
+                <h3>Government Certificates</h3>
+                <ul>
+                    <li>Income Certificate</li>
+                    <li>Community Certificate</li>
+                    <li>Residence Certificate</li>
+                    <li>OBC Certificate</li>
+                    <li>First Graduate Certificate</li>
+                    <li>Minority Certificate</li>
+                </ul>
+            </div>
+
+            <div class="special-card">
+                <h3>Welfare Schemes</h3>
+                <ul>
+                    <li>Senior Citizen Assistance</li>
+                    <li>Marriage Assistance</li>
+                    <li>Maternity Assistance</li>
+                    <li>Monthly Pension Assistance</li>
+                    <li>Natural Death Assistance</li>
+                    <li>Accidental Death Assistance</li>
+                    <li>House Construction Assistance</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section class="why" id="about">
+    <div class="container">
+
+        <div class="section-heading">
+            <small>ABOUT KMS</small>
+            <h2>Why Choose KMS E-Sevai Maiyam?</h2>
+            <p>Convenient assistance for your digital and documentation needs.</p>
+        </div>
+
+        <div class="why-grid">
+
+            <div class="why-card">
+                <div>🤝</div>
+                <h3>Customer Support</h3>
+                <p>Friendly assistance for your service enquiries.</p>
+            </div>
+
+            <div class="why-card">
+                <div>⚡</div>
+                <h3>Convenient Service</h3>
+                <p>Multiple digital services available in one place.</p>
+            </div>
+
+            <div class="why-card">
+                <div>🔒</div>
+                <h3>Responsible Assistance</h3>
+                <p>Your application details are handled with care.</p>
+            </div>
+
+            <div class="why-card">
+                <div>📍</div>
+                <h3>Local Support</h3>
+                <p>Accessible service assistance in Palani.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+    <div class="container">
+
+        <div class="section-heading">
+            <small>GET IN TOUCH</small>
+            <h2>Contact KMS E-Sevai Maiyam</h2>
+            <p>Contact us for government services, insurance and financial service enquiries.</p>
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-details">
+                <h3>Contact Information</h3>
+
+                <div class="contact-item">
+                    <span class="icon">📍</span>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Palani, Tamil Nadu, India</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span class="icon">📞</span>
+                    <div>
+                        <h4>Phone</h4>
+                        <a href="tel:9894288851">9894288851</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span class="icon">💬</span>
+                    <div>
+                        <h4>WhatsApp</h4>
+                        <a href="https://wa.me/919894288851" target="_blank" rel="noopener">Chat with us</a>
+                    </div>
+                </div>
+
+                <div class="contact-actions">
+                    <a class="btn btn-gold" href="tel:9894288851">Call Now</a>
+                    <a class="btn" style="background:#25D366;color:white"
+                       href="https://wa.me/919894288851?text=Hello%20KMS%20E-Sevai%20Maiyam"
+                       target="_blank" rel="noopener">WhatsApp Us</a>
+                </div>
+            </div>
+
+            <div class="map">
+                <iframe
+                    src="https://www.google.com/maps?q=Palani,Tamil%20Nadu&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="KMS E-Sevai Maiyam location map">
+                </iframe>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container">
+        <h2>KMS E-Sevai Maiyam</h2>
+        <p class="tamil">கே.எம்.எஸ் இ-சேவை மையம்</p>
+        <p>Government Services | Insurance | Financial Services | Digital Assistance</p>
+        <p>Palani, Tamil Nadu</p>
+        <p>Contact: <a href="tel:9894288851">9894288851</a></p>
+        <p>© <span id="currentYear"></span> KMS E-Sevai Maiyam. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+
+<a class="floating whatsapp"
+   href="https://wa.me/919894288851?text=Hello%20KMS%20E-Sevai%20Maiyam"
+   target="_blank" rel="noopener"
+   aria-label="Contact KMS on WhatsApp">✆</a>
+
+<!-- FLOATING CALL -->
+
+<a class="floating call"
+   href="tel:9894288851"
+   aria-label="Call KMS E-Sevai Maiyam">☎</a>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("navMenu").classList.toggle("active");
+}
+
+function closeMenu() {
+    document.getElementById("navMenu").classList.remove("active");
+}
+
+function searchServices() {
+    let input = document.getElementById("serviceSearch")
+        .value.toLowerCase().trim();
+
+    let cards = document.querySelectorAll(".service-card");
+    let count = 0;
+
+    cards.forEach(card => {
+        let content = (
+            card.innerText + " " +
+            (card.getAttribute("data-search") || "")
+        ).toLowerCase();
+
+        if (content.includes(input)) {
+            card.style.display = "block";
+            count++;
+        } else {
+            card.style.display = "none";
+        }
+    });
+
+    document.getElementById("noResults").style.display =
+        count === 0 ? "block" : "none";
+}
+
+// Automatically update copyright year
+document.getElementById("currentYear").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
